@@ -1,0 +1,21 @@
+{
+  "name": "webdesk",
+  "version": "1.0.0",
+  "description": "Build complete one-page small business websites from a short brief. Prepaid credits via Stripe.",
+  "mcpServers": {
+    "webdesk": {
+      "httpUrl": "https://redcenterstudio.com/api/webdesk/mcp",
+      "headers": {
+        "Authorization": "Bearer ${WEBDESK_API_KEY}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "WebDesk API key",
+      "description": "Free API key from https://redcenterstudio.com/webdesk/agents/ (starts with wd_)",
+      "envVar": "WEBDESK_API_KEY",
+      "sensitive": true
+    }
+  ]
+}
