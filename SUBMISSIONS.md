@@ -32,7 +32,7 @@ in a pack of 25. The agent can top up credits itself with buy_credits.
 **One line:** Free website checks: AI search readiness, AI crawler access, domain health, DNS risks, Bubble errors.
 **Short description:**
 Five free checks as MCP tools, no API key. geo_audit scores how ready a website is for AI assistants and search
-engines (AI crawler access, sitemap, llms.txt, structured data, titles) and writes copy-paste fixes. ai_crawler_check
+engines (AI crawler access, text without JavaScript, sitemap, structured data, titles) and writes copy-paste fixes. ai_crawler_check
 shows whether the AI search crawlers from OpenAI, Anthropic, Perplexity and Google can reach a site, by robots.txt and
 a firewall test. domain_health checks domain and certificate expiry, DNS basics and email security (SPF, DMARC,
 DKIM). spof_scan reads public DNS to show which companies run a business's email, sign-in, DNS and website, and what
